@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Root Care Dental Clinic · Baijnath &amp; Hamirpur</title>
+<meta name="description" content="Root canal treatment, implants, braces, crowns and general dentistry in Baijnath and Hamirpur, Himachal Pradesh. Rated 5.0 on Google at both branches.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&family=Hind:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#0E3B43;
+    --teal-2:#164D57;
+    --sky:#DCEBEE;
+    --mist:#F1F7F8;
+    --white:#FFFFFF;
+    --ink:#132A2F;
+    --slate:#4A6166;
+    --marigold:#F2A93B;
+    --line:#D3E3E6;
+    --display:"Bricolage Grotesque", system-ui, sans-serif;
+    --body:"Hind", system-ui, sans-serif;
+    --r-lg:28px; --r-md:18px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:var(--body);font-size:1.125rem;line-height:1.6;color:var(--ink);background:var(--white);-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--marigold);outline-offset:3px;border-radius:6px}
+  .wrap{width:min(1200px,100% - 3rem);margin-inline:auto}
+  h1,h2,h3{font-family:var(--display);margin:0;line-height:1.04;letter-spacing:-.025em;color:var(--teal)}
+  p{margin:0}
+  .btn{display:inline-flex;align-items:center;gap:.6rem;padding:1rem 1.5rem;border-radius:999px;font-weight:600;font-size:1.02rem;text-decoration:none;transition:background .15s, transform .15s}
+  .btn:active{transform:scale(.98)}
+  .btn-primary{background:var(--teal);color:var(--white)}
+  .btn-primary:hover{background:var(--teal-2)}
+  .btn-gold{background:var(--marigold);color:var(--teal)}
+  .btn-gold:hover{background:#F6BB5E}
+  .btn-line{border:1.5px solid var(--line);color:var(--teal);background:var(--white)}
+  .btn-line:hover{border-color:var(--teal)}
+  .btn svg{width:18px;height:18px;flex:none}
+  .stars{color:var(--marigold);letter-spacing:.08em}
+
+  /* ---------- Nav ---------- */
+  .nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.88);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid transparent;transition:border-color .2s}
+  .nav.scrolled{border-color:var(--line)}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+  .logo{display:flex;align-items:center;gap:.7rem;text-decoration:none}
+  .logo svg{width:38px;height:38px}
+  .logo b{font-family:var(--display);font-weight:700;font-size:1.2rem;color:var(--teal);letter-spacing:-.01em;display:block;line-height:1.1}
+  .logo span{font-size:.85rem;color:var(--slate);display:block;line-height:1.2}
+  .nav-links{display:flex;gap:2rem;font-size:1rem;font-weight:500}
+  .nav-links a{text-decoration:none;color:var(--slate)}
+  .nav-links a:hover{color:var(--teal)}
+  @media (max-width:900px){.nav-links{display:none}}
+  @media (max-width:520px){.nav .btn{display:none}}
+
+  /* ---------- Hero ---------- */
+  .hero{padding:3.5rem 0 5rem;position:relative}
+  .hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:4rem;align-items:center}
+  .badge{display:inline-flex;align-items:center;gap:.6rem;background:var(--mist);border:1px solid var(--line);padding:.45rem .95rem .4rem .6rem;border-radius:999px;font-size:.95rem;font-weight:500;color:var(--teal)}
+  .badge .g{width:22px;height:22px;border-radius:50%;background:var(--white);display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:.85rem;color:#4285F4;box-shadow:0 1px 2px rgba(14,59,67,.15)}
+  .hero h1{font-size:clamp(2.8rem,6.2vw,5.4rem);font-weight:800;margin:1.5rem 0 1.5rem;max-width:12ch}
+  .hero h1 .hi{display:block;font-family:var(--body);font-weight:600;color:var(--marigold);font-size:.42em;letter-spacing:0;margin-bottom:.6rem}
+  .hero .lede{font-size:1.25rem;color:var(--slate);max-width:40ch}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2.25rem}
+  .hero-meta{display:flex;gap:2.5rem;margin-top:2.75rem;padding-top:2rem;border-top:1px solid var(--line);flex-wrap:wrap}
+  .hero-meta div{font-size:.95rem;color:var(--slate);line-height:1.4}
+  .hero-meta strong{display:block;font-family:var(--display);font-size:1.7rem;font-weight:700;color:var(--teal);letter-spacing:-.02em}
+
+  .hero-visual{position:relative}
+  .hero-photo{border-radius:var(--r-lg);overflow:hidden;aspect-ratio:4/5;background:var(--sky)}
+  .hero-photo img{width:100%;height:100%;object-fit:cover}
+  .float-quote{position:absolute;left:-3rem;bottom:2.5rem;width:min(340px,80%);background:var(--white);border-radius:var(--r-md);padding:1.35rem 1.4rem;box-shadow:0 24px 60px -20px rgba(14,59,67,.35)}
+  .float-quote p{font-size:1rem;line-height:1.5;color:var(--ink)}
+  .float-quote footer{margin-top:.75rem;font-size:.9rem;color:var(--slate);display:flex;justify-content:space-between}
+  .float-chip{position:absolute;right:1.25rem;top:1.25rem;background:var(--teal);color:var(--white);border-radius:var(--r-md);padding:.9rem 1.1rem;text-align:center;line-height:1.2}
+  .float-chip strong{display:block;font-family:var(--display);font-size:2rem;font-weight:800}
+  .float-chip span{font-size:.85rem;opacity:.85}
+  @media (max-width:960px){
+    .hero-grid{grid-template-columns:1fr;gap:3rem}
+    .hero-photo{aspect-ratio:4/3}
+    .float-quote{left:1rem;bottom:1rem}
+  }
+
+  /* ---------- Section shell ---------- */
+  section.block{padding:6.5rem 0}
+  .head{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:3rem;flex-wrap:wrap}
+  .head h2{font-size:clamp(2.2rem,4.4vw,3.6rem);font-weight:800;max-width:16ch}
+  .head p{color:var(--slate);max-width:44ch}
+
+  /* ---------- Treatments (bento) ---------- */
+  .bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:minmax(150px,auto);gap:1.25rem}
+  .tile{border-radius:var(--r-lg);overflow:hidden;position:relative;background:var(--mist);padding:2rem;display:flex;flex-direction:column;justify-content:flex-end}
+  .tile h3{font-size:1.6rem;font-weight:700}
+  .tile p{color:var(--slate);margin-top:.5rem;font-size:1.02rem}
+  .tile.photo{color:var(--white);min-height:440px;padding:2.25rem}
+  .tile.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .tile.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,59,67,0) 35%,rgba(10,40,46,.88) 100%)}
+  .tile.photo > div{position:relative;z-index:1}
+  .tile.photo h3{color:var(--white);font-size:2.1rem}
+  .tile.photo p{color:#D6E7EA;max-width:40ch}
+  .tile .tag{display:inline-block;background:var(--marigold);color:var(--teal);font-weight:600;font-size:.85rem;padding:.25rem .7rem;border-radius:999px;margin-bottom:1rem}
+  .t-rct{grid-column:span 7;grid-row:span 2}
+  .t-impl{grid-column:span 5;grid-row:span 2}
+  .t-sm{grid-column:span 3}
+  .tile.sm{min-height:190px;background:var(--mist);border:1px solid var(--line)}
+  .tile.sm h3{font-size:1.3rem}
+  .tile.sm .ico{width:44px;height:44px;border-radius:12px;background:var(--white);display:grid;place-items:center;margin-bottom:auto;color:var(--teal)}
+  .tile.sm .ico svg{width:24px;height:24px}
+  @media (max-width:960px){.t-rct,.t-impl{grid-column:span 12}.t-sm{grid-column:span 6}}
+  @media (max-width:560px){.t-sm{grid-column:span 12}.tile.photo{min-height:380px}}
+
+  /* ---------- Visit steps ---------- */
+  .visit{background:var(--mist)}
+  .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:4.5rem;align-items:center}
+  .visit-photo{border-radius:var(--r-lg);overflow:hidden;aspect-ratio:1/1}
+  .visit-photo img{width:100%;height:100%;object-fit:cover}
+  .visit h2{font-size:clamp(2.2rem,4.2vw,3.4rem);font-weight:800;margin-bottom:2.5rem;max-width:14ch}
+  .steps{list-style:none;margin:0;padding:0;counter-reset:s}
+  .steps li{counter-increment:s;display:grid;grid-template-columns:3.25rem 1fr;gap:1.1rem;padding:1.4rem 0;border-top:1px solid var(--line)}
+  .steps li::before{content:counter(s);width:3.25rem;height:3.25rem;border-radius:50%;background:var(--teal);color:var(--white);display:grid;place-items:center;font-family:var(--display);font-weight:700;font-size:1.25rem}
+  .steps h3{font-size:1.3rem;font-weight:700}
+  .steps p{color:var(--slate);margin-top:.3rem;font-size:1.02rem}
+  @media (max-width:900px){.visit-grid{grid-template-columns:1fr;gap:2.5rem}.visit-photo{aspect-ratio:16/10}}
+
+  /* ---------- Reviews ---------- */
+  .reviews{background:var(--teal);color:var(--white)}
+  .reviews .head h2{color:var(--white)}
+  .reviews .head p{color:#B9D3D8}
+  .score{display:flex;align-items:center;gap:1.25rem}
+  .score strong{font-family:var(--display);font-size:4.5rem;font-weight:800;line-height:1;color:var(--white)}
+  .score .stars{font-size:1.4rem;display:block}
+  .score span{color:#B9D3D8;font-size:.98rem}
+  .review-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1.25rem}
+  .rv{background:var(--teal-2);border-radius:var(--r-md);padding:1.75rem;display:flex;flex-direction:column}
+  .rv blockquote{margin:0 0 1.5rem;font-size:1.05rem;line-height:1.6;color:#E6F0F2}
+  .rv.feature{grid-row:span 2;background:var(--white);color:var(--ink)}
+  .rv.feature blockquote{font-family:var(--display);font-size:clamp(1.5rem,2.3vw,2rem);font-weight:500;line-height:1.3;letter-spacing:-.015em;color:var(--teal)}
+  .rv .who{margin-top:auto;display:flex;align-items:center;gap:.8rem}
+  .rv .av{width:42px;height:42px;border-radius:50%;background:var(--marigold);color:var(--teal);display:grid;place-items:center;font-family:var(--display);font-weight:700;flex:none}
+  .rv .who b{display:block;font-weight:600;line-height:1.2}
+  .rv .who small{color:#9FC0C6;font-size:.88rem}
+  .rv.feature .who small{color:var(--slate)}
+  .rv .stars{font-size:.95rem;margin-bottom:1rem}
+  .reviews .src{margin-top:2rem;font-size:.92rem;color:#9FC0C6}
+  @media (max-width:960px){.review-grid{grid-template-columns:1fr 1fr}.rv.feature{grid-column:span 2;grid-row:auto}}
+  @media (max-width:620px){.review-grid{grid-template-columns:1fr}.rv.feature{grid-column:auto}}
+
+  /* ---------- Doctor ---------- */
+  .doc-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:4.5rem;align-items:center}
+  .doc-photo{border-radius:var(--r-lg);overflow:hidden;aspect-ratio:3/2}
+  .doc-photo img{width:100%;height:100%;object-fit:cover}
+  .doc-grid h2{font-size:clamp(2.2rem,4.2vw,3.4rem);font-weight:800}
+  .doc-grid .cred{display:inline-block;margin:1rem 0 1.5rem;background:var(--mist);border:1px solid var(--line);border-radius:999px;padding:.3rem .9rem;font-weight:500;color:var(--teal);font-size:.98rem}
+  .doc-grid p.body{color:var(--slate);font-size:1.2rem;max-width:46ch}
+  .doc-grid blockquote{margin:2rem 0 0;padding-left:1.25rem;border-left:3px solid var(--marigold);font-size:1.1rem;color:var(--ink)}
+  .doc-grid blockquote cite{display:block;font-style:normal;color:var(--slate);font-size:.95rem;margin-top:.4rem}
+  @media (max-width:900px){.doc-grid{grid-template-columns:1fr;gap:2.5rem}}
+
+  /* ---------- Branches ---------- */
+  .branches{background:var(--mist)}
+  .br-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+  .br{background:var(--white);border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
+  .br iframe{width:100%;height:240px;border:0;display:block;background:var(--sky)}
+  .br-body{padding:2rem;display:flex;flex-direction:column;flex:1}
+  .br-top{display:flex;justify-content:space-between;align-items:start;gap:1rem}
+  .br h3{font-size:2rem;font-weight:800}
+  .status{font-size:.85rem;font-weight:600;padding:.3rem .75rem;border-radius:999px;background:#DFF3E6;color:#1C6B3A;white-space:nowrap}
+  .status.closed{background:#F7E7E3;color:#93402F}
+  .br address{font-style:normal;color:var(--slate);margin:.6rem 0 1.5rem}
+  .hours{width:100%;border-collapse:collapse;font-size:1rem;margin-bottom:1.75rem}
+  .hours td{padding:.5rem 0;border-bottom:1px solid var(--line)}
+  .hours td:last-child{text-align:right;color:var(--slate)}
+  .hours tr.today td{font-weight:600;color:var(--teal)}
+  .hours tr.today td:first-child::after{content:"Today";margin-left:.6rem;font-size:.75rem;background:var(--marigold);color:var(--teal);padding:.1rem .5rem;border-radius:999px;vertical-align:middle}
+  .br .actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:auto}
+  @media (max-width:860px){.br-grid{grid-template-columns:1fr}}
+
+  /* ---------- CTA + footer ---------- */
+  .cta{padding:6rem 0}
+  .cta-box{background:var(--teal);border-radius:var(--r-lg);padding:4rem;display:grid;grid-template-columns:1.3fr 1fr;gap:3rem;align-items:center;position:relative;overflow:hidden}
+  .cta-box h2{color:var(--white);font-size:clamp(2.2rem,4.4vw,3.6rem);font-weight:800;max-width:14ch}
+  .cta-box p{color:#B9D3D8;margin-top:1rem;max-width:40ch}
+  .cta-calls{display:grid;gap:1rem}
+  .cta-call{display:block;background:var(--teal-2);border-radius:var(--r-md);padding:1.25rem 1.5rem;text-decoration:none;color:var(--white);transition:background .15s}
+  .cta-call:hover{background:#1D5C67}
+  .cta-call span{font-size:.95rem;color:#B9D3D8}
+  .cta-call strong{display:block;font-family:var(--display);font-size:1.75rem;font-weight:700;letter-spacing:-.01em}
+  @media (max-width:860px){.cta-box{grid-template-columns:1fr;padding:2.5rem}}
+
+  .foot{padding:2.5rem 0 3rem;color:var(--slate);font-size:.95rem}
+  .foot .wrap{display:flex;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:2rem}
+
+  .callbar{display:none}
+  @media (max-width:640px){
+    body{padding-bottom:4.75rem}
+    .callbar{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;position:fixed;inset:auto 0 0;padding:.65rem;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-top:1px solid var(--line);z-index:30}
+    .callbar a{background:var(--teal);color:var(--white);text-align:center;padding:.85rem;border-radius:12px;font-weight:600;text-decoration:none}
+  }
+
+  /* One orchestrated entrance for the hero only */
+  @media (prefers-reduced-motion:no-preference){
+    .hero-copy > *{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+    .hero-copy > *:nth-child(2){animation-delay:.08s}
+    .hero-copy > *:nth-child(3){animation-delay:.16s}
+    .hero-copy > *:nth-child(4){animation-delay:.24s}
+    .hero-copy > *:nth-child(5){animation-delay:.32s}
+    .hero-visual{animation:fade 1s .15s both}
+    .float-quote{animation:rise .7s .6s cubic-bezier(.2,.7,.2,1) both}
+    @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+    @keyframes fade{from{opacity:0;transform:scale(.98)}to{opacity:1;transform:none}}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Root Care Dental Clinic, home">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#0E3B43"/><path d="M13.5 11c-3 0-4.8 2.6-4.3 6 .4 2.6 1.6 4.2 2.3 7 .6 2.6.9 6 2.6 6 1.6 0 1.8-3 2.4-5.2.4-1.4 1.2-2.2 2.5-2.2s2.1.8 2.5 2.2c.6 2.2.8 5.2 2.4 5.2 1.7 0 2-3.4 2.6-6 .7-2.8 1.9-4.4 2.3-7 .5-3.4-1.3-6-4.3-6-2.2 0-3.2 1.2-5.5 1.2S15.7 11 13.5 11Z" fill="#F2A93B"/></svg>
+      <div><b>Root Care</b><span>Dental Clinic</span></div>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#treatments">Treatments</a>
+      <a href="#visit">Your visit</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#branches">Branches</a>
+    </nav>
+    <a class="btn btn-primary" href="#branches">Book a visit</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="badge"><span class="g" aria-hidden="true">G</span><span class="stars" aria-hidden="true">★★★★★</span> 5.0 on Google · both branches</span>
+        <h1 id="hero-title"><span class="hi" lang="hi">रूट केयर डेंटल क्लिनिक</span>Root canals that feel easier than you expected.</h1>
+        <p class="lede">Gentle, careful dental treatment in Baijnath and Hamirpur, from root canals and retreatment to implants, braces and crowns.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="tel:+919816218279"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>Call Baijnath</a>
+          <a class="btn btn-line" href="tel:+918894693772"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>Call Hamirpur</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>5.0</strong>Google rating</div>
+          <div><strong>17</strong>Google reviews</div>
+          <div><strong>2</strong>branches in Himachal</div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo"><img src="images/hero-chair.jpg" alt="A modern dental chair with overhead light and instrument tray"></div>
+        <div class="float-chip"><strong>5.0</strong><span class="stars" aria-hidden="true">★★★★★</span><br><span>Google</span></div>
+        <figure class="float-quote">
+          <p>“There was hardly any pain, and the doctor took her time and did everything very carefully.”</p>
+          <footer><b>Om Parkash</b><span>3 root canals</span></footer>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="treatments" class="block" aria-labelledby="t-title">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="t-title">Treatments for the whole family</h2>
+        <p>Root canal work is our speciality, including teeth that need a second treatment. We take care of everything else too.</p>
+      </div>
+      <div class="bento">
+        <article class="tile photo t-rct">
+          <img src="images/xray-lightbox.jpg" alt="A dentist studying 3D dental X-ray scans on a light box">
+          <div>
+            <span class="tag">Our speciality</span>
+            <h3>Root canal treatment &amp; retreatment</h3>
+            <p>Save an infected or painful tooth instead of losing it. We show you your X-rays and explain every step before we start.</p>
+          </div>
+        </article>
+        <article class="tile photo t-impl">
+          <img src="images/implant-model.jpg" alt="A model showing a dental implant between two natural teeth">
+          <div>
+            <h3>Dental implants</h3>
+            <p>A fixed, natural-looking replacement for a missing tooth.</p>
+          </div>
+        </article>
+        <article class="tile sm t-sm">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 10h18M3 14h18"/><rect x="6" y="8" width="3" height="8" rx="1"/><rect x="15" y="8" width="3" height="8" rx="1"/></svg></span>
+          <h3>Braces</h3><p>Straighten crowded or uneven teeth.</p>
+        </article>
+        <article class="tile sm t-sm">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 9c0-3 2-5 4-5 1.3 0 2 .6 3 .6S13.7 4 15 4c2 0 4 2 4 5H5Z"/><path d="M6 9c.3 4 1 11 3 11 1.5 0 1.4-5 3-5s1.5 5 3 5c2 0 2.7-7 3-11"/></svg></span>
+          <h3>Crowns</h3><p>Protect and restore a weak or treated tooth.</p>
+        </article>
+        <article class="tile sm t-sm">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3l1.8 4.2L18 9l-4.2 1.8L12 15l-1.8-4.2L6 9l4.2-1.8Z"/><path d="M18 15l.9 2.1L21 18l-2.1.9L18 21l-.9-2.1L15 18l2.1-.9Z"/></svg></span>
+          <h3>Composite veneers</h3><p>Reshape chipped or uneven front teeth, often in one sitting.</p>
+        </article>
+        <article class="tile sm t-sm">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20 14 10"/><path d="m14 10 2-6 4 4-6 2Z"/></svg></span>
+          <h3>Scaling &amp; fillings</h3><p>Cleanings, fillings and checkups for all ages.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" class="block visit" aria-labelledby="v-title">
+    <div class="wrap visit-grid">
+      <div class="visit-photo"><img src="images/xray-tablet.jpg" alt="A gloved hand pointing at dental scans on a tablet"></div>
+      <div>
+        <h2 id="v-title">What a root canal visit looks like</h2>
+        <ol class="steps">
+          <li><div><h3>Check-up and X-ray</h3><p>We find the cause of the pain and show you the X-ray, so you know exactly what is happening.</p></div></li>
+          <li><div><h3>Gentle, unhurried treatment</h3><p>The tooth is numbed and cleaned carefully. Patients have told us it was easier than they expected.</p></div></li>
+          <li><div><h3>Follow-up and reminders</h3><p>We plan the next appointment around your schedule and remind you before it.</p></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="block reviews" aria-labelledby="r-title">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="r-title">Patients say it better than we can</h2>
+        <div class="score">
+          <strong>5.0</strong>
+          <div><span class="stars" aria-hidden="true">★★★★★</span><span>17 Google reviews across Baijnath and Hamirpur</span></div>
+        </div>
+      </div>
+      <div class="review-grid">
+        <figure class="rv feature">
+          <div class="stars" aria-label="5 stars">★★★★★</div>
+          <blockquote>“I got three root canals done here and honestly, the whole treatment was much easier than I expected. There was hardly any pain, and the doctor took her time and did everything very carefully.”</blockquote>
+          <figcaption class="who"><span class="av" aria-hidden="true">O</span><div><b>Om Parkash</b><small>Baijnath branch</small></div></figcaption>
+        </figure>
+        <figure class="rv">
+          <div class="stars" aria-label="5 stars">★★★★★</div>
+          <blockquote>“Both the receptionist as well as the dentist were sweet and professional. She gave me a proper follow up of my treatment and showed me my X-rays.”</blockquote>
+          <figcaption class="who"><span class="av" aria-hidden="true">D</span><div><b>Diya Thakur</b><small>Hamirpur branch</small></div></figcaption>
+        </figure>
+        <figure class="rv">
+          <div class="stars" aria-label="5 stars">★★★★★</div>
+          <blockquote>“Dr. Kalpana Khanoria was so caring and gentle, and made the whole treatment feel comfortable and easy.”</blockquote>
+          <figcaption class="who"><span class="av" aria-hidden="true">S</span><div><b>Sh_ Thakur</b><small>Baijnath · Local Guide</small></div></figcaption>
+        </figure>
+        <figure class="rv">
+          <div class="stars" aria-label="5 stars">★★★★★</div>
+          <blockquote>“The dentist was professional, caring, and explained everything clearly. The staff were also friendly and helpful. Highly recommended!”</blockquote>
+          <figcaption class="who"><span class="av" aria-hidden="true">R</span><div><b>Reynu</b><small>Baijnath branch</small></div></figcaption>
+        </figure>
+        <figure class="rv">
+          <div class="stars" aria-label="5 stars">★★★★★</div>
+          <blockquote>“The doctor there is so sweet and she always keeps smiling. I highly recommend this clinic for any of your dental problems.”</blockquote>
+          <figcaption class="who"><span class="av" aria-hidden="true">K</span><div><b>Karma Dolma</b><small>Hamirpur branch</small></div></figcaption>
+        </figure>
+      </div>
+      <p class="src">Quoted from the clinic's Google Maps reviews, lightly trimmed for length.</p>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="d-title">
+    <div class="wrap doc-grid">
+      <div class="doc-photo"><img src="images/chair-blue.jpg" alt="A dental treatment room with a blue dental chair and instruments"></div>
+      <div>
+        <h2 id="d-title">Dr. Kalpana Khanoria</h2>
+        <span class="cred">MDS · Baijnath branch</span>
+        <p class="body">Patients mention the same things again and again: she takes her time, explains each step clearly, and keeps treatment gentle.</p>
+        <blockquote>“The dentist was professional, caring, and explained everything clearly.”<cite>Reynu, Google review</cite></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="branches" class="block branches" aria-labelledby="b-title">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="b-title">Two branches, one standard of care</h2>
+        <p>Call the branch nearest you to book an appointment.</p>
+      </div>
+      <div class="br-grid">
+        <article class="br">
+          <iframe title="Map of Root Care Dental Clinic, Baijnath" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Root+Care+Dental+Clinic,+Ganesh+Bazar,+Baijnath,+Himachal+Pradesh+176125&output=embed"></iframe>
+          <div class="br-body">
+            <div class="br-top"><h3>Baijnath</h3><span class="status" data-branch="baijnath"></span></div>
+            <address>Ganesh Bazar, Baijnath, Himachal Pradesh 176125</address>
+            <table class="hours" data-branch="baijnath">
+              <tr data-day="1"><td>Monday</td><td>Closed</td></tr>
+              <tr data-day="2"><td>Tuesday</td><td>10 AM – 4 PM</td></tr>
+              <tr data-day="3"><td>Wednesday</td><td>10 AM – 4 PM</td></tr>
+              <tr data-day="4"><td>Thursday</td><td>10 AM – 4 PM</td></tr>
+              <tr data-day="5"><td>Friday</td><td>10 AM – 4 PM</td></tr>
+              <tr data-day="6"><td>Saturday</td><td>10 AM – 4 PM</td></tr>
+              <tr data-day="0"><td>Sunday</td><td>10 AM – 4 PM</td></tr>
+            </table>
+            <div class="actions">
+              <a class="btn btn-primary" href="tel:+919816218279">Call +91 98162 18279</a>
+              <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&query=Root+Care+Dental+Clinic+Ganesh+Bazar+Baijnath" target="_blank" rel="noopener">Directions</a>
+            </div>
+          </div>
+        </article>
+        <article class="br">
+          <iframe title="Map of Root Care Dental Clinic, Hamirpur" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Root+Care+Dental+clinic,+Agriculture+Colony,+Hamirpur,+Himachal+Pradesh+177001&output=embed"></iframe>
+          <div class="br-body">
+            <div class="br-top"><h3>Hamirpur</h3><span class="status" data-branch="hamirpur"></span></div>
+            <address>First floor, opp. Dr. RKGMC, Agriculture Colony, Hamirpur, Himachal Pradesh 177001</address>
+            <table class="hours" data-branch="hamirpur">
+              <tr data-day="1"><td>Monday</td><td>9 AM – 5 PM</td></tr>
+              <tr data-day="2"><td>Tuesday</td><td>9 AM – 5 PM</td></tr>
+              <tr data-day="3"><td>Wednesday</td><td>9 AM – 5 PM</td></tr>
+              <tr data-day="4"><td>Thursday</td><td>9 AM – 5 PM</td></tr>
+              <tr data-day="5"><td>Friday</td><td>9 AM – 5 PM</td></tr>
+              <tr data-day="6"><td>Saturday</td><td>9 AM – 5 PM</td></tr>
+              <tr data-day="0"><td>Sunday</td><td>Closed</td></tr>
+            </table>
+            <div class="actions">
+              <a class="btn btn-primary" href="tel:+918894693772">Call +91 88946 93772</a>
+              <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&query=Root+Care+Dental+Clinic+Agriculture+Colony+Hamirpur" target="_blank" rel="noopener">Directions</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" aria-labelledby="c-title">
+    <div class="wrap">
+      <div class="cta-box">
+        <div>
+          <h2 id="c-title">Tooth pain? Don't wait it out.</h2>
+          <p>Call us today and we'll find a time that works for you.</p>
+        </div>
+        <div class="cta-calls">
+          <a class="cta-call" href="tel:+919816218279"><span>Baijnath · Tue–Sun</span><strong>+91 98162 18279</strong></a>
+          <a class="cta-call" href="tel:+918894693772"><span>Hamirpur · Mon–Sat</span><strong>+91 88946 93772</strong></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>© Root Care Dental Clinic · <span lang="hi">रूट केयर डेंटल क्लिनिक</span></span>
+    <span>Baijnath &amp; Hamirpur, Himachal Pradesh</span>
+  </div>
+</footer>
+
+<nav class="callbar" aria-label="Call a branch">
+  <a href="tel:+919816218279">Call Baijnath</a>
+  <a href="tel:+918894693772">Call Hamirpur</a>
+</nav>
+
+<script>
+  // Opening hours in India time: [open, close] per weekday (0 = Sunday); null = closed
+  const HOURS = {
+    baijnath: [[10,16],null,[10,16],[10,16],[10,16],[10,16],[10,16]],
+    hamirpur: [null,[9,17],[9,17],[9,17],[9,17],[9,17],[9,17]]
+  };
+  const parts = new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Kolkata',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date());
+  const get = t => parts.find(p => p.type === t).value;
+  const day = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(get('weekday'));
+  const now = +get('hour') + (+get('minute'))/60;
+  for (const [branch, week] of Object.entries(HOURS)) {
+    const h = week[day];
+    const open = !!h && now >= h[0] && now < h[1];
+    document.querySelectorAll(`.status[data-branch="${branch}"]`).forEach(el => {
+      el.textContent = open ? 'Open now' : 'Closed now';
+      el.classList.toggle('closed', !open);
+    });
+    document.querySelector(`.hours[data-branch="${branch}"] tr[data-day="${day}"]`)?.classList.add('today');
+  }
+  const nav = document.getElementById('nav');
+  addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 8), {passive:true});
+</script>
+</body>
+</html>
